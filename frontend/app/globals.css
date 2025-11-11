@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+/* Tailwind v4 theme configuration */
+@theme {
+  --color-gray-950: #030712;
+}
+
+/* Light theme (default) */
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --border: 214 32% 91%;
+    --primary: 221 83% 53%;
+    --secondary: 210 40% 96%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+  }
+
+  /* Dark theme */
+  .dark {
+    --background: 222 47% 5%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 7%;
+    --card-foreground: 210 40% 98%;
+    --border: 217 33% 17%;
+    --primary: 217 91% 60%;
+    --secondary: 217 33% 12%;
+    --muted: 217 33% 12%;
+    --muted-foreground: 215 20% 65%;
+  }
+
+  /* Alternative dark theme selector */
+  [data-theme="dark"] {
+    --background: 222 47% 5%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 7%;
+    --card-foreground: 210 40% 98%;
+    --border: 217 33% 17%;
+    --primary: 217 91% 60%;
+    --secondary: 217 33% 12%;
+    --muted: 217 33% 12%;
+    --muted-foreground: 215 20% 65%;
+  }
+
+  /* Apply colors to body and html */
+  body {
+    @apply bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100;
+  }
+}
+
+/* Custom scrollbar */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 3px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.5);
+}
+
+/* Smooth transitions */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-duration: 200ms;
+  transition-timing-function: ease-in-out;
+}
+
+/* Prevent transition on page load */
+.no-transition * {
+  transition: none !important;
+}
+
+/* Ensure dark mode applies properly */
+html.dark,
+html[data-theme="dark"] {
+  color-scheme: dark;
+  background-color: rgb(3 7 18); /* gray-950 */
+}
+
+html.light,
+html[data-theme="light"],
+html:not(.dark):not([data-theme="dark"]) {
+  color-scheme: light;
+  background-color: white;
+}

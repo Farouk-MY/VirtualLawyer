@@ -1,0 +1,43 @@
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Environment variables
+.env
+.env.local
+*.env
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+
+# Database files
+*.db
+*.sqlite
+chroma_db/
+data/vectors/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# API Keys (important!)
+**/config/secrets.json

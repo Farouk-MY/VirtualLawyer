@@ -1,0 +1,39 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+
+# Database
+sqlalchemy
+alembic
+psycopg2-binary
+gtts
+
+# LLM & AI - FREE
+groq
+langchain
+langchain-core
+langchain-community
+langchain-groq
+
+# Vector Database - Windows Friendly
+faiss-cpu
+sentence-transformers
+numpy
+
+# Document Processing
+pypdf2
+python-docx
+pillow
+
+# Utilities
+python-dotenv
+pydantic
+pydantic-settings
+httpx
+aiofiles
+
+# Testing
+pytest
+pytest-asyncio
